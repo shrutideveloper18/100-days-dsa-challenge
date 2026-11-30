@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1089-duplicate-zeros](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1089-duplicate-zeros) |
 | [0704-binary-search](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0704-binary-search) |
 | [0035-search-insert-position](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0035-search-insert-position) |
+| [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [1089-duplicate-zeros](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1089-duplicate-zeros) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
 ## Binary Search
 |  |
 | ------- |
