@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0125-valid-palindrome) |
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [1089-duplicate-zeros](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1089-duplicate-zeros) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0234-palindrome-linked-list) |
 | [0002-add-two-numbers](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0021-merge-two-sorted-lists) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
