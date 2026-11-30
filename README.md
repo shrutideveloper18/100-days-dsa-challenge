@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1089-duplicate-zeros](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1089-duplicate-zeros) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [0058-length-of-last-word](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0168-excel-sheet-column-title) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -445,4 +447,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
