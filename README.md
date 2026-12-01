@@ -116,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0168-excel-sheet-column-title) |
+| [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -277,10 +278,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0678-valid-parenthesis-string) |
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1191-k-concatenation-maximum-sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1191-k-concatenation-maximum-sum) |
+| [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0509-fibonacci-number) |
+| [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
 ## Sliding Window
 |  |
 | ------- |
