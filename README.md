@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0168-excel-sheet-column-title) |
 | [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
+| [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0058-length-of-last-word) |
 | [0168-excel-sheet-column-title](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0168-excel-sheet-column-title) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -252,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0287-find-the-duplicate-number) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
 ## Recursion
 |  |
 | ------- |
@@ -367,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2390-removing-stars-from-a-string) |
 | [1929-concatenation-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
 ## Segment Tree
 |  |
 | ------- |
