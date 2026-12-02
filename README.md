@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Math
 |  |
 | ------- |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
+| [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
