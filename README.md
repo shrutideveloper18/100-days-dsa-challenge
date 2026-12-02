@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0704-binary-search) |
 | [0035-search-insert-position](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0035-search-insert-position) |
 | [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1031-maximum-sum-of-two-non-overlapping-subarrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1031-maximum-sum-of-two-non-overlapping-subarrays) |
 | [1191-k-concatenation-maximum-sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1191-k-concatenation-maximum-sum) |
 | [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Memoization
 |  |
 | ------- |
