@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 | [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 | [0409-longest-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0409-longest-palindrome) |
+| [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
 ## Math
 |  |
 | ------- |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 | [0409-longest-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0409-longest-palindrome) |
+| [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
 ## Divide and Conquer
 |  |
 | ------- |
