@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0035-search-insert-position) |
 | [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 ## Hash Table
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
+| [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 ## Math
 |  |
 | ------- |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0021-merge-two-sorted-lists) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -457,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0225-implement-stack-using-queues) |
+| [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 ## Trie
 |  |
 | ------- |
@@ -486,4 +490,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0278-first-bad-version](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0374-guess-number-higher-or-lower) |
+## Hash Function
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
