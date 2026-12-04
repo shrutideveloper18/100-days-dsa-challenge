@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
+| [0092-reverse-linked-list-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0092-reverse-linked-list-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
