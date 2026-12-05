@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0024-swap-nodes-in-pairs) |
+| [0025-reverse-nodes-in-k-group](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -335,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 | [0092-reverse-linked-list-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0092-reverse-linked-list-ii) |
 | [0024-swap-nodes-in-pairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0024-swap-nodes-in-pairs) |
+| [0025-reverse-nodes-in-k-group](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0025-reverse-nodes-in-k-group) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
