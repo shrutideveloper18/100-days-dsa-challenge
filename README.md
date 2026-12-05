@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [0027-remove-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0061-rotate-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0061-rotate-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0092-reverse-linked-list-ii) |
 | [0024-swap-nodes-in-pairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0025-reverse-nodes-in-k-group) |
+| [0061-rotate-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0061-rotate-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
