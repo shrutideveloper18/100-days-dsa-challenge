@@ -3,15 +3,15 @@ class Solution {
         int low=0;
         int high=nums.length-1;
         while(low<=high){
-            int mid=low+(high-low)/2;
-            if(nums[mid]==target){
-                return mid;
+            int guess=(low+high)/2;
+            if(nums[guess]==target){
+                return guess;
             }
-            else if(nums[mid]>target){
-                high=mid-1;
+            else if(nums[guess]<target){
+                low=guess+1;
             }
             else{
-                low=mid+1;
+                high=guess-1;
             }
         }
         return -1;
