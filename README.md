@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0374-guess-number-higher-or-lower](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0374-guess-number-higher-or-lower) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
 ## Matrix
 |  |
 | ------- |
