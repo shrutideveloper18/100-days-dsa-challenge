@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
+| [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
+| [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
 ## Two Pointers
 |  |
 | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0061-rotate-list) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
 ## Binary Search
 |  |
 | ------- |
