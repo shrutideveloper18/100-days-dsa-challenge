@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2428-maximum-sum-of-an-hourglass) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -190,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0061-rotate-list) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
 | [0409-longest-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0409-longest-palindrome) |
 | [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Divide and Conquer
 |  |
 | ------- |
