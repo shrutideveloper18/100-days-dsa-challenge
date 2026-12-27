@@ -132,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0168-excel-sheet-column-title) |
 | [0070-climbing-stairs](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0070-climbing-stairs) |
 | [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0409-longest-palindrome) |
 | [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [0067-add-binary](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0067-add-binary) |
+| [3894-traffic-signal-color](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/3894-traffic-signal-color) |
 ## Segment Tree
 |  |
 | ------- |
