@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2428-maximum-sum-of-an-hourglass](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2104-sum-of-subarray-ranges) |
+| [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
 |  |
 | ------- |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
+| [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
 ## Matrix
 |  |
 | ------- |
