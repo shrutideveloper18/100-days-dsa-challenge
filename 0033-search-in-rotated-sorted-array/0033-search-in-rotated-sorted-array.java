@@ -1,31 +1,44 @@
 class Solution {
     public int search(int[] nums, int target) {
-        int low = 0;
-        int high = nums.length - 1;
-        int res = -1;
-
-        while (low <= high) {
-            int guess = low + (high - low) / 2;
-
-            if (nums[guess] == target) {
+        int low=0;
+        int high=nums.length-1;
+        int n=nums.length-1;
+        while(low<=high){
+            int guess=(low+high)/2;
+            if(nums[guess]==target){
                 return guess;
             }
-
-            if (nums[low] <= nums[guess]) {
-                if (nums[low] <= target && target < nums[guess]) {
-                    high = guess - 1;
-                } else {
-                    low = guess + 1;
+            //part 1
+            if(nums[guess]>nums[n]){
+                if(nums[guess]<target){
+                    //go right
+                    low=guess+1;
                 }
-            } else {
-                if (nums[guess] < target && target <= nums[high]) {
-                    low = guess + 1;
-                } else {
-                    high = guess - 1;
+                else{
+                    if(target<nums[0]){
+                        //go right
+                        low=guess+1;
+                    }
+                    else{
+                        //go left
+                        high=guess-1;
+                    }
+                }
+            }
+            if(nums[guess]<=nums[n]){
+                if(nums[guess]>target){
+                    high=guess-1;
+                }
+                else{
+                    if(nums[n]<target){
+                        high=guess-1;
+                    }
+                    else{
+                        low=guess+1;
+                    }
                 }
             }
         }
-
-        return res;
+        return -1;
     }
 }
