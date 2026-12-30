@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2104-sum-of-subarray-ranges) |
 | [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0706-design-hashmap) |
 | [0409-longest-palindrome](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0409-longest-palindrome) |
 | [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0290-word-pattern) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3894-traffic-signal-color](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/3894-traffic-signal-color) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0387-first-unique-character-in-a-string) |
 | [0383-ransom-note](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0383-ransom-note) |
 | [1189-maximum-number-of-balloons](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1189-maximum-number-of-balloons) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
