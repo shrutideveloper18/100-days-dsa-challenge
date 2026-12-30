@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Hash Table
 |  |
 | ------- |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [0349-intersection-of-two-arrays](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0349-intersection-of-two-arrays) |
 | [0018-4sum](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0018-4sum) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Matrix
 |  |
 | ------- |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2428-maximum-sum-of-an-hourglass](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## String
 |  |
 | ------- |
@@ -495,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2333-minimum-sum-of-squared-difference) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Enumeration
 |  |
 | ------- |
