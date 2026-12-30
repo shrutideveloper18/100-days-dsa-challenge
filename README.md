@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2053-kth-distinct-string-in-an-array) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0033-search-in-rotated-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0875-koko-eating-bananas) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [0074-search-a-2d-matrix](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0074-search-a-2d-matrix) |
+| [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
 ## String
 |  |
 | ------- |
@@ -278,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0169-majority-element) |
 | [0053-maximum-subarray](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0053-maximum-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0918-maximum-sum-circular-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/shrutideveloper18/100-days-dsa-challenge/tree/master/0240-search-a-2d-matrix-ii) |
 ## Counting
 |  |
 | ------- |
